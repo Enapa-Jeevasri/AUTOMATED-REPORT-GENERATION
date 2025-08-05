@@ -69,7 +69,7 @@ Report Export: The final report is saved as a PDF or DOCX.
 Reduces human error.
 
 # output
-![Image](https://github.com/user-attachments/assets/33d1602f-16f1-485a-89b2-f30daf98d07a)
+![Image](https://github.com/user-attachments/assets/606cdd2b-d9db-4e44-a412-56d4f7be778b)
 
 Increases reporting consistency.
 
