@@ -68,6 +68,9 @@ Report Export: The final report is saved as a PDF or DOCX.
 
 Reduces human error.
 
+# output
+![Image](https://github.com/user-attachments/assets/33d1602f-16f1-485a-89b2-f30daf98d07a)
+
 Increases reporting consistency.
 
 Can be scaled or reused for different data sets.
